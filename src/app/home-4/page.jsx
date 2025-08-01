@@ -14,7 +14,7 @@ import FooterTwo from '@/layout/footers/footer-2';
 
 
 export const metadata = {
-  title: "Shofy - Home Four",
+  title: "Rimberio - Home Four",
 };
 
 export default function HomePageFour() {

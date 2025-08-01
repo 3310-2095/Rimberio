@@ -130,7 +130,7 @@ const PopularProducts = () => {
                   <TextShapeLine />
                 </span>
                 <h3 className="tp-section-title-2">
-                  Popular on the Shofy store.
+                  Popular on the Rimberio store.
                 </h3>
               </div>
             </div>

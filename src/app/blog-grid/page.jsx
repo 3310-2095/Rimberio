@@ -6,7 +6,7 @@ import Footer from "@/layout/footers/footer";
 
 
 export const metadata = {
-  title: "Shofy - Blog Grid Page",
+  title: "Rimberio - Blog Grid Page",
 };
 
 export default function BlogGridPage() {
